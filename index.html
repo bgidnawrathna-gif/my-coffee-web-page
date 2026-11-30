@@ -44,7 +44,7 @@
 <div class="drawer" id="dr"><button class="btn ghost" style="align-self:flex-end" onclick="drawer(0)">Close ✕</button><h3>Your order</h3>
  <label>Pickup branch<select id="obranch"></select></label><div id="lines"></div><div class="row"><b>Total</b><b>Rs. <span id="tot">0</span></b></div><p class="tag" id="earn" style="margin:0"></p>
  <label>Name<input id="oname" placeholder="Your name"></label><label>Email<input id="omail" type="email" placeholder="you@email.com"></label>
- <button class="btn" onclick="checkout()">Pay & place order</button><button class="btn ghost" onclick="waOrder()">💬 Send order via WhatsApp</button><p class="tag" style="text-align:center"><a href="#" onclick="openTrack();return false" style="color:var(--a)">Track an order</a> · <a href="#" onclick="openRewards();return false" style="color:var(--a)">⭐ My rewards</a></p><p class="tag">Demo checkout – connects to a real gateway once the backend is added.</p></div>
+ <button class="btn" onclick="checkout()">Test payment — PayHere Sandbox</button><button class="btn ghost" onclick="waOrder()">💬 Send order via WhatsApp</button><p class="tag" style="text-align:center"><a href="#" onclick="openTrack();return false" style="color:var(--a)">Track an order</a> · <a href="#" onclick="openRewards();return false" style="color:var(--a)">⭐ My rewards</a></p><p class="tag">Sandbox payments use test cards only and do not create real orders. Use Pay at café to save an unpaid order.</p></div>
 <div class="modal" id="m1"><div class="box"><h3>Confirm reservation</h3><p class="tag" id="rsum"></p>
  <label>Full name<input id="rn"></label><label>Email<input id="re" type="email"></label><label>Phone<input id="rp" type="tel"></label><label>Occasion<select id="rocc"><option>None</option><option>Birthday</option><option>Anniversary</option><option>Date night</option><option>Business meeting</option><option>Other</option></select></label><label>Special requests (optional)<textarea id="rnote" maxlength="300" placeholder="High chair, window seat, cake on arrival…"></textarea></label>
  <div class="preBox"><label style="display:flex;gap:10px;align-items:flex-start;margin:0"><input type="checkbox" id="rpre" style="width:auto;margin-top:4px"><span><b>🍽️ Pre-order my cart</b><br><small class="tag" id="preSum"></small></span></label></div>
@@ -57,4 +57,4 @@
 <div class="modal" id="m3"><div class="box" id="m3b"></div></div>
 <div class="toast" id="toast"></div>
 
-<script src="script.js"></script></body></html>
+<script src="script.js"></script><script src="coffee-integration.js"></script></body></html>
